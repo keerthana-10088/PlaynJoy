@@ -1,0 +1,313 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(135deg, #fff0f6, #e9f5ff, #fff8e6);
+  color: #39304a;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+.topbar h1 {
+  color: #9d64d8;
+  margin: 0;
+}
+
+.topbar span {
+  color: #888;
+  font-weight: bold;
+}
+
+.heading {
+  text-align: center;
+  padding: 35px 10px 20px;
+}
+
+.heading h1 {
+  font-size: 42px;
+  margin-bottom: 5px;
+  color: #8c58c5;
+}
+
+.heading p {
+  color: #777;
+  font-size: 18px;
+}
+
+.game-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.game-card {
+  border: none;
+  min-height: 190px;
+  border-radius: 25px;
+  padding: 22px 12px;
+  box-shadow: 0 8px 15px #00000012;
+  transition: 0.25s;
+  color: #39304a;
+}
+
+.game-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 14px 25px #00000020;
+}
+
+.game-icon {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.game-card h2 {
+  font-size: 19px;
+  margin: 5px;
+}
+
+.open-label {
+  display: inline-block;
+  margin-top: 10px;
+  background: white;
+  padding: 7px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #8052b4;
+}
+
+.game-page {
+  background: white;
+  border-radius: 25px;
+  margin-top: 30px;
+  padding: 25px;
+  min-height: 500px;
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.back-btn {
+  background: #eee3ff;
+  color: #7441ad;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.game-content {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.game-content h2 {
+  color: #8653bf;
+  font-size: 30px;
+}
+
+.game-content h1 {
+  font-size: 42px;
+}
+
+.game-content input {
+  padding: 13px;
+  border: 2px solid #d9c6f4;
+  border-radius: 12px;
+  font-size: 18px;
+  width: 220px;
+  margin: 10px;
+}
+
+.play-btn {
+  border: none;
+  border-radius: 20px;
+  background: #9865d2;
+  color: white;
+  padding: 12px 22px;
+  margin: 10px 5px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.play-btn:hover {
+  background: #7042aa;
+}
+
+.play-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.memory-grid,
+.tic-grid,
+.mole-grid,
+.stars-grid,
+.simon-grid {
+  display: grid;
+  gap: 12px;
+  justify-content: center;
+  margin: 25px auto;
+}
+
+.memory-grid {
+  grid-template-columns: repeat(4, 75px);
+}
+
+.memory-card {
+  height: 75px;
+  border: none;
+  border-radius: 15px;
+  background: #f2e5ff;
+  font-size: 35px;
+}
+
+.tic-grid {
+  grid-template-columns: repeat(3, 90px);
+}
+
+.tic-grid button {
+  width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 15px;
+  background: #e9ddff;
+  color: #7441ad;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.choice-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 35px;
+}
+
+.choice-row button {
+  font-size: 55px;
+  border: none;
+  border-radius: 20px;
+  background: #f5eaff;
+  padding: 20px;
+}
+
+.color-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 500px;
+  margin: 25px auto;
+}
+
+.color-grid button {
+  width: 120px;
+  padding: 15px;
+  border: 2px solid white;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 1px 3px #333;
+}
+
+.mole-grid {
+  grid-template-columns: repeat(3, 90px);
+}
+
+.mole-grid button {
+  height: 85px;
+  border: none;
+  border-radius: 50%;
+  background: #e7d9c9;
+  font-size: 40px;
+}
+
+.stars-grid {
+  grid-template-columns: repeat(4, 75px);
+}
+
+.stars-grid button {
+  border: none;
+  background: #fff4c9;
+  border-radius: 15px;
+  font-size: 35px;
+  height: 70px;
+}
+
+.simon-grid {
+  grid-template-columns: repeat(2, 100px);
+}
+
+.simon-grid button {
+  height: 95px;
+  border: none;
+  border-radius: 20px;
+  font-size: 45px;
+  background: #f0e5ff;
+}
+
+.scramble {
+  letter-spacing: 10px;
+  color: #9865d2;
+}
+
+@media (max-width: 850px) {
+  .game-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 12px;
+  }
+
+  .topbar {
+    padding: 15px;
+  }
+
+  .topbar h1 {
+    font-size: 22px;
+  }
+
+  .topbar span {
+    font-size: 12px;
+  }
+
+  .heading h1 {
+    font-size: 32px;
+  }
+
+  .game-list {
+    gap: 12px;
+  }
+
+  .game-card {
+    min-height: 160px;
+  }
+}
